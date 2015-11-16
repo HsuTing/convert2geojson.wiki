@@ -33,7 +33,7 @@ Write those fields which you want in `include`. In this example, Village is fiel
 * Open a simple map
 
 ```
-{
+module.exports = {
   input: [...],
   output: {},
   simple: {
@@ -50,10 +50,10 @@ Write those fields which you want in `include`. In this example, Village is fiel
 ```
 If you just open a simple map, `id` is not important. You can set every name which you want. Add your filename in `include`, but file must in the folder of `output.path`. `center` is for map center.
 
-* Setting the level of Scaling
+* Setting the level of scaling
 
 ```
-{
+module.exports = {
   input: [...],
   output: {},
   simple: {
