@@ -24,3 +24,5 @@
 
 - Simple map will be at `http://localhost:9090/`.
 - Simple map server use [webpack dev server API](https://webpack.github.io/docs/webpack-dev-server.html).
+
+![Simple map](https://goo.gl/photos/324yEHLSyzVBPyPcA)
