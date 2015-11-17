@@ -7,7 +7,7 @@ module.exports = {
   input: [
     {'try': {
       url: './input/test.json',
-      symbol: {lon: 'Longitude', lat: 'Latitude', unity: { Village: "Village" }}
+      symbol: {lon: 'Longitude', lat: 'Latitude', unit: { Village: "Village" }}
     }}  
   ],  
   output: {
@@ -17,7 +17,7 @@ module.exports = {
 }
 ```
 1. In input, first key name is output filename. In this example, try is output filename. `url` can be **a path of file or a link**. `lon` is name of Longitude. `lat` is name of Latitude. For example, if your file is like `{Longitude: 120, Latitude: 24}`, you need to set `{lon: 'Longitude', lat: 'Latitude'}`.
-2. The most important thing is `unity`. You need to tell program your min unity. If you do not know how to set, you can see [home page](https://github.com/HsuTing/convert2geojson/wiki).
+2. The most important thing is `unity`. You need to tell program your min unity. `unit` is min unit of every data, and other data will be added in min `unit`. 
 3. `[name]` in filename is fixed. Do not modify it, but file extension can change to every type you want. `path` is output folder, every file will be created in here.
 
 ## Choose output field
@@ -26,7 +26,7 @@ module.exports = {
 ...
   {'try': {
     url: './input/test.json',
-    symbol: {lon: 'Longitude', lat: 'Latitude', include: { Village: "vill" }, unity: { Village: "Village" }}
+    symbol: {lon: 'Longitude', lat: 'Latitude', include: { Village: "vill" }, unit: { Village: "Village" }}
   }} 
 ...
 ```
