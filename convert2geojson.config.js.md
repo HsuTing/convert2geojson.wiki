@@ -26,7 +26,7 @@ module.exports = {
 ...
   {'try': {
     url: './input/test.json',
-    symbol: {lon: 'Longitude', lat: 'Latitude', include: { Village: "vill" }}
+    symbol: {lon: 'Longitude', lat: 'Latitude', include: { Village: "vill" }, unity: { Village: "Village" }}
   }} 
 ...
 ```
