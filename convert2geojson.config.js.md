@@ -50,6 +50,7 @@ module.exports = {
 ```
 If you just open a simple map, `id` is not important. You can set every name which you want. Add your filename in `include`, but file must in the folder of `output.path`. `center` is for map center.
 
+
 * Setting the level of scaling
 
 ```
@@ -72,3 +73,18 @@ module.exports = {
 }
 ```
 `zoom.normal` is for starting and reseting. It is default at **8**. `zoom.min` and `zoom.max` is min and max number. `min` is default at **1**, and `max` is default at **17**. Every number in `zoom` must be in **1 ~ 17**, and `normal` must be between `min` and `max`. 
+
+* Choose output fields
+```
+module.exports = {
+  input: [...],
+  output: {},
+  simple: {
+    ...
+    include: [
+      {'try': {title: {County: "", Date: "time"}, content: {Village: "village"}}}
+    ]
+  }
+}
+```
+If you want to add all information in popup content, you just need to empty it, like `{'try': {}}`. `title` will be in popup content at starting. The format in `title` and `content` is same. If value is empty, that will show only value. For example, if your data is like `{"Country": "Taiwan"}`, you can set `{Country}`, and will get `Taiwan` in output. On the other hand, you set `{Country: "Country"}`, and will get `Country: Taiwan`.
