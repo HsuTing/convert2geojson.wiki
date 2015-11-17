@@ -4,15 +4,97 @@
 
 ## json 
 
-* Every form is acceptable, but data must be in a array.
-* Same field name may let you face some problems.
+* Every form is acceptable, but data must have a min unity.
+* Same field name will be collect in array.
 * Example:
+
+Input
 ```
 [
-  {...},
-  {...},
-  {...}
+  {
+    "name": "title",
+    "data": {
+      "Lon": "120",
+      "Lat": "24",
+      "num": "test",
+      "test": {
+        "num": "0",
+        "try": "1",
+        "array": [
+          {"num": "24"}
+        ]   
+      }   
+    }   
+  },  
+  {
+    "name": "title2",
+    "data": {
+      "Lon": "120.2",
+      "Lat": "24.1",
+      "num": "test",
+      "test": {
+        "num": "2",
+        "try": "5",
+        "array": [
+          {"num": "10"},
+          {"num": "2"}
+        ]   
+      }   
+    }   
+  }
 ]
+```
+
+Output
+```
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120,
+          24
+        ]
+      },
+      "properties": {
+        "name": "title",
+        "num": [
+          "test",
+          "0",
+          "24"
+        ],
+        "try": "1",
+        "lon": "120",
+        "lat": "24"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          120.2,
+          24.1
+        ]
+      },
+      "properties": {
+        "name": "title2",
+        "num": [
+          "test",
+          "2",
+          "10",
+          "2"
+        ],
+        "try": "5",
+        "lon": "120.2",
+        "lat": "24.1"
+      }
+    }
+  ]
+}
 ```
 
 ## Command
