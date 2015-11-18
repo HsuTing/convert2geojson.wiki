@@ -40,3 +40,83 @@ If you set `unit: { num: "" }`, The program will find this to be a unit.
 
 * Program will find the form which is same as unit from top to bottom. and other data will be added to unit final. Other data in same level will be included in `unit`.
 * `unit` is for same complex data, so do not be worry about this. You just set one field `key` on the top level in `unit`.
+
+## When you need to set special unit
+
+If your input data like this
+```
+{
+  "year": "2015",
+  "data": [
+    {
+      "name": "Taipei",
+      "Lat": 121,
+      "Lon": 25
+    },
+    {
+      "name": "Tokyo",
+      "Lat": 139,
+      "Lon": 35
+    }
+  ]
+}
+```
+
+You just set `unit` to `{name: ""}`, and `year` will be added in all field in `data`. It is like this.
+```
+"data": [
+  {
+    "name": "Taipei",
+    "Lat": 121,
+    "Lon": 25,
+    "year": "2015"
+  },
+  {
+    "name": "Tokyo",
+    "Lat": 139,
+    "Lon": 35,
+    "year": "2015"
+  }
+]
+```
+
+Then, your output file will be like this.
+```
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          25,
+          121
+        ]
+      },
+      "properties": {
+        "year": "2015",
+        "name": "Taipei",
+        "lon": 25,
+        "lat": 121
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          35,
+          139
+        ]
+      },
+      "properties": {
+        "year": "2015",
+        "name": "Tokyo",
+        "lon": 35,
+        "lat": 139
+      }
+    }
+  ]
+}
+```
