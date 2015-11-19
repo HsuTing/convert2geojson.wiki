@@ -50,13 +50,13 @@ If your input data like this
   "data": [
     {
       "name": "Taipei",
-      "Lat": 121,
-      "Lon": 25
+      "Lat": 25,
+      "Lon": 121
     },
     {
       "name": "Tokyo",
-      "Lat": 139,
-      "Lon": 35
+      "Lat": 35,
+      "Lon": 139
     }
   ]
 }
@@ -67,14 +67,14 @@ You just set `unit` to `{name: ""}`, and `year` will be added in all field in `d
 "data": [
   {
     "name": "Taipei",
-    "Lat": 121,
-    "Lon": 25,
+    "Lat": 25,
+    "Lon": 121,
     "year": "2015"
   },
   {
     "name": "Tokyo",
-    "Lat": 139,
-    "Lon": 35,
+    "Lat": 35,
+    "Lon": 139,
     "year": "2015"
   }
 ]
@@ -90,15 +90,15 @@ Then, your output file will be like this.
       "geometry": {
         "type": "Point",
         "coordinates": [
-          25,
-          121
+          121,
+          25
         ]
       },
       "properties": {
         "year": "2015",
         "name": "Taipei",
-        "lon": 25,
-        "lat": 121
+        "lon": 121,
+        "lat": 25
       }
     },
     {
@@ -106,15 +106,15 @@ Then, your output file will be like this.
       "geometry": {
         "type": "Point",
         "coordinates": [
-          35,
-          139
+          139,
+          35
         ]
       },
       "properties": {
         "year": "2015",
         "name": "Tokyo",
-        "lon": 35,
-        "lat": 139
+        "lon": 139,
+        "lat": 35
       }
     }
   ]
