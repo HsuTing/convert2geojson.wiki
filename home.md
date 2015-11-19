@@ -17,7 +17,7 @@
 ## json 
 
 * Every form is acceptable, but data must have a min unit.
-* Same field name will be collect in array.
+* Same field name will be collected in array.
 * Data example:
 
 1. Point
