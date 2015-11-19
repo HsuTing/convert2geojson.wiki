@@ -1,4 +1,4 @@
-# unit
+# What is unit
 
 `unit` is a difficult argument. As a result, I open a new page to Explain this. For example, I have a input file like this.
 ```
@@ -16,27 +16,37 @@
 ]
 ```
 
-If you set `unit: { num: {} }`, The program will find this to be a unit.
-```
-"num": {
-  "no": "0",
-  "test": "1"
-}
-```
-
-If you set `unit: { num: "" }`, The program will find this to be a unit.
+If you need to set your `unit` like this.
 ```
 {
-  "num": "0",
-  "text": {
-    "name": "title", 
-    "num": {
-      "no": "0",
-      "test": "1"
-    }
+  "name": "title", 
+  "num": {
+    "no": "0",
+    "test": "1"
   }
 }
 ```
+
+If you need to set your `unit` like this.
+```
+{
+  "name": "title", 
+  "num": {
+    "no": "0",
+    "test": "1"
+  }
+}
+```
+
+Then, you need to simplify this.
+```
+{
+  "num": {
+  }
+}
+```
+
+Final, you can find you need to set `unit` as `{num: {}}`.
 
 * Program will find the form which is same as unit from top to bottom. and other data will be added to unit final. Other data in same level will be included in `unit`.
 * `unit` is for same complex data, so do not be worry about this. You just set one field `key` on the top level in `unit`.
