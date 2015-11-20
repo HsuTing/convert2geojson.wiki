@@ -6,6 +6,11 @@
 * [Set](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#set)
 * [Reset](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#reset)
 
+## Example code
+
+* [Example one](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/index2.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/index2.html)
+* [Example two](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/index.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/)
+
 ## Map
 
 * You can require `convert2geojson.config.js` like this.
