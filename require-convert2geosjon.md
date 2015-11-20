@@ -1,1 +1,100 @@
 # Require convert2geosjon
+
+* [Map](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#map)
+* [Init](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#init)
+* [Add](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#add)
+* [Set](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#set)
+* [Reset](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#reset)
+
+## Map
+
+* You can require `convert2geojson.config.js` like this.
+```
+var convert2geojson = require('convert2geojson');
+var config = require('./convert2geojson.config.js');
+
+(function() {
+  convert2geojson.Map(config);
+})();
+```
+
+* You also use an object.
+```
+var convert2geojson = require('convert2geojson');
+
+(function() {
+  convert2geojson.Map({
+    output: {
+      filename: '[name].geojson',
+      path: './output/'
+    },
+    simple: {
+      id: "map",
+      center: {
+        lat: 23.619, 
+        lon: 120.795,
+        zoom: {
+          normal: 8, 
+          min: 1,
+          max: 17
+        }
+      },
+      include: [
+        {'data': {}}
+      ]
+    }
+  });
+})();
+```
+
+* If you do not know how to set `convert2geojson.config.js`. You can see [open simple map](https://github.com/HsuTing/convert2geojson/wiki/open-a-simple-map).
+
+## Init
+
+```
+  let map = convert2geojson.Init("map", {
+    lat: 23.619, 
+    lon: 120.795,
+    zoom: {
+      normal: 8,  
+      min: 1,
+      max: 17
+    }   
+  }); 
+```
+* The first argument is `id` for map.
+* The second argument is for setting map, and it is the same with `simple.center` in `convert2geojson.config.js`.
+
+## Add
+
+```
+  convert2geojson.Add(map, "./example/data/[name].geojson", [
+    {'data': {}}
+  ]);
+```
+* You need to save data from `Init` to a variable, and give this variable to add in the first argument.
+* The second argument is the path of your file, and it`s form is `(your path)/[name](your file extension)`. You do not change `[name]`. Because program will change `[name]` to `filename`.
+* The third is an array, and it is the same with `simple.include` in `convert2geojson.config.js`.
+
+## Set
+
+```
+  $(".simple-map-set").click(function() { convert2geojson.Set(map); }); 
+```
+
+* This is set map to user`s GPS positioning.
+
+## Reset
+
+```
+  $(".simple-map-reset").click(function() {
+    convert2geojson.Reset(map, {
+      lat: 23.619, 
+      lon: 120.795,
+      zoom: 8
+    }); 
+  });
+```
+
+* You need to save data from `Init` to a variable, and give this variable to add in the first argument.
+* Reset map at the place where you set.
