@@ -1,6 +1,6 @@
 # Require convert2geosjon
 
-* [Map](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#map)
+* [Map](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#map) -> do all thing including `Init`, `Add`, `Set` and `Reset`
 * [Init](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#init)
 * [Add](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#add)
 * [Set](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#set)
