@@ -40,7 +40,20 @@ module.exports = {
   {'try': {
     url: './input/test.json',
     symbol: {lon: 'Longitude', lat: 'Latitude', include: { Village: "vill" }, unit: { Village: "Village" }}
-  }} 
+  }}
 ...
 ```
 Write those fields which you want in `include`. In this example, Village is field in input filename, and vill is field in output filename. Therefore, if your data is like `{Village: 10}`, you will get output like `{vill: 10}`.
+
+## Add function
+
+```
+...
+  {'try': {
+    url: './input/test.json',
+    handle: function(d) { d[0].data[0].name = "try_1"; return d; }
+    symbol: {lon: 'Longitude', lat: 'Latitude', include: { Village: "vill" }, unit: { Village: "Village" }}
+  }}
+...
+```
+You can add a function before program handles the data. You need to add a function to `handle`.
