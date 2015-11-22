@@ -80,7 +80,7 @@ var convert2geojson = require('convert2geojson');
   ]);
 ```
 * You need to save data from `Init` to a variable, and give this variable to add in the first argument.
-* The second argument is the path of your file, and it`s form is `(your path)/[name](your file extension)`. You do not change `[name]`. Because program will change `[name]` to `filename`.
+* The second argument is the path of your file, and this form is `{your path}/[name].{your file extension}`. You do not change `[name]`. Because program will change `[name]` to `filename`.
 * The third is an array, and it is the same with `simple.include` in `convert2geojson.config.js`.
 
 ## Set
