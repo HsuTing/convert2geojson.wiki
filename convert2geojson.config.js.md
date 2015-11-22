@@ -27,7 +27,7 @@ module.exports = {
 ...
   {'try': {
     url: './input/test.json',
-    symbol: {lon: 'Longitude', lat: 'Latitude', path: 'pathname', unit: { Village: "Village" }}
+    symbol: {path: 'pathname', unit: { Village: "Village" }}
   }} 
 ...
 ```
