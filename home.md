@@ -121,6 +121,8 @@ Output
 
 ## csv
 
+* `csv` convert to `Point` only.
+
 Input
 ```
 Date,Lat,Lon,Value
