@@ -1,6 +1,8 @@
 # What is unit
 
-`unit` is a difficult argument. As a result, I open a new page to Explain this. For example, I have a input file like this.
+`unit` is a difficult argument. As a result, I open a new page to Explain this. It is just for `json` file. you do not be worried about this if you use other type files.
+
+For example, I have a input file like this.
 ```
 [
   {
