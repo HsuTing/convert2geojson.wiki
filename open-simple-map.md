@@ -63,7 +63,7 @@ module.exports = {
 ```
 If you want to add all information in popup content, you just need to empty it, like `{'try': {}}`. `title` will be in popup content at starting. The format in `title` and `content` is same. If value is empty, that will show only value. For example, if your data is like `{"Country": "Taiwan"}`, you can set `{Country: ""}`, and will get `Taiwan` in output. On the other hand, you set `{Country: "Country"}`, and will get `Country: Taiwan`.
 
-![Choose output field](https://lh3.googleusercontent.com/ilFmXDDZ_DkpXGSWe7v5ZEzo6EYe7yANoXFWEolTK9p5S3cgl0Jq9meT6ftE_gCVecms2M2HJgT6TJBYa8iqw70qm83oo_aJxas3bN_6VAuVrOhloyiD9vkdItpiQoVP9HcDLgNXBqXXLk8LZS9lhTKFfSAVtOosvhFqnSiLf1f4pWDCJZZQxjFGvIAZ84wN39xZ45LF94WJ-y16oJxacM-U9jDuf1rTV84oilpHgCWy8trNwgjT1Mrec3QGBqef3gXeAbZQMKje-vfPRrWj_8IJSxf8ZqmXtZSs-dYyorTvl0BncXFFmulG7ZxphmOLg6JvLQqkQHDGsiNFRcam6h1YiCibpI1S68XQA7Y7LuQRZSMg2mP1vTXHm8eGea9YY2VvmVb-A_gyAfDeEfROEtJ1ZoHsR9Afnv-iW_iDRj55aSpD7uj-tb5eQyCupZr7LRoSH57BkhMNf8LQpiYcrhM147meFnMHTIZAPsAWN9bB2Tt7uorl3KXf7MDEWyFF5sSRvD2nQmxDIp7SXAmZI2ftpw7SzYcYiK9fw6lYLGY=w522-h414-no)
+![Choose output field](https://lh3.googleusercontent.com/1QeWa7bl-FYf27W3EzMWFH4GQ1yLQtq1OpOh2N7AM0t-BZvhIAIn6Sj5c3ba57IEhYUTCvNLzkZ7bewMMCEWQls-2MOe6aZy5Y5zOTE06NLdLMxsdXuubAOO4VlR8MwB_AE6BEXBaOsiSfB0B9oYaWkGi6sF8bA43g4YWEa5Y0bS8FomT2ATvsxOVRQ_vghrbaeKoYCpbLTHvh32WXgz3Q4305Yek--lisLj5kB-ov5aggEyobdY8crr5RUtLdWvOqjElV9megHn2OfHCganfQ4_DZtefOY67IzONzKKHW5poj_BFsvU6hbOyx-YokoScBVVgvJGeoURmoY3HI-QJpd2DlqDNvVUfTy9lZ8JnWjCfAVXTESkamInq0hUtLKhFfad_hc_Q0nc4xR2QyJc8qdqWElDOgeJK6SQM9LM7pAjkY1HUIa9gC07dfiymBNQlR8WSqXArZ3gTprVCO4Rpio6OXufCJTRg1DMU5u_4WTTk6US7Pl8F0TNi0YZb0H-tb-oxi1vorZQ-a0RLGG9luAFvuwd3T6BpQFtBJmeV0g=w522-h414-no)
 
 ## Custom point icons
 
