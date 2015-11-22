@@ -100,3 +100,23 @@ function pointFunction(info, point) {
 };
 ```
 If you do not return a icon, it will set point to a default icon. If you have problem about setting custom point icons, you can see [leaflet documentation](http://leafletjs.com/reference.html).
+
+## Filter data
+
+```
+function filterFunction(info) {
+  if(info.year == 2015) {
+    return true;
+  }
+}
+module.exports = {
+  output: {...},
+  simple: {
+    ...
+    include: [
+      {'try': {filter: filterFunction}}
+    ]
+  }
+}
+```
+You can filter your data. You need to add a data in `simple.include.{filename}.filter`. In function, argument `info` is all information in your data. If you do not return a value, it is ok.
