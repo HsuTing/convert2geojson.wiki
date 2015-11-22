@@ -31,7 +31,7 @@ module.exports = {
   }} 
 ...
 ```
-`pathname` is `key` in data. For example, if your data is like `{'line': [ [10, 20], [20, 30] ]}`, you need to set `{path: 'line'}`.
+`pathname` is `key` in data. For example, if your data is like `{'line': [ [10, 20], [20, 30] ]}`, you need to set `{path: 'line'}`. This is also for `json` file.
 
 ## Choose output field
 
