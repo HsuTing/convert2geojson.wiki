@@ -10,8 +10,8 @@ This is just for easy map. So, if you want to do some complex map, you can see [
 
 ## Example code
 
-* [Example one](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/index2.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/index2.html)
-* [Example two](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/index.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/)
+* [Example one](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/index1.jsx) -> [Demo](http://localhost/develop/node_modules/convert2geojson/example/index1.html)
+* [Example two](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/index2.jsx) -> [Demo](http://localhost/develop/node_modules/convert2geojson/example/index2.html)
 
 ## Map
 
