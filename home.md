@@ -118,3 +118,70 @@ Output
   ]
 }
 ```
+
+## csv
+
+Input
+```
+Date,Lat,Lon,Value
+10/15,21,20,100
+10/25,12,34,50
+10/25,14,52,83
+```
+
+Output
+```
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          20,
+          21
+        ]
+      },
+      "properties": {
+        "Date": "10/15",
+        "Lat": "21",
+        "Lon": "20",
+        "Value": "100"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34,
+          12
+        ]
+      },
+      "properties": {
+        "Date": "10/25",
+        "Lat": "12",
+        "Lon": "34",
+        "Value": "50"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          52,
+          14
+        ]
+      },
+      "properties": {
+        "Date": "10/25",
+        "Lat": "14",
+        "Lon": "52",
+        "Value": "83"
+      }
+    }
+  ]
+}
+```
