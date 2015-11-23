@@ -79,6 +79,13 @@ var convert2geojson = require('convert2geojson');
     {'data': {}}
   ]);
 ```
+If your data is not at local, you need to set second argument to be `undefined`, and add data in third argument`s object.
+```
+  var output = {"type":"Feature","geometry":{"type":"Point","coordinates":[125.6,10.1]},"properties":{"name":"Dinagat Islands"}};
+  convert2geojson.Add(map, undefined, [
+    {'data': {data: output}}
+  ]);
+```
 * You need to save data from `Init` to a variable, and give this variable to add in the first argument.
 * The second argument is the path of your file, and this form is `{your path}/[name].{your file extension}`. You do not change `[name]`. Because program will change `[name]` to `filename`.
 * The third is an array, and it is the same with `simple.include` in `convert2geojson.config.js`.
