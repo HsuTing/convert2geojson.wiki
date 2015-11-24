@@ -42,11 +42,7 @@ var convert2geojson = require('convert2geojson');
       center: {
         lat: 23.619, 
         lon: 120.795,
-        zoom: {
-          normal: 8, 
-          min: 1,
-          max: 17
-        }
+        zoom: 7
       },
       include: [
         {'data': {}}
@@ -64,11 +60,7 @@ var convert2geojson = require('convert2geojson');
   let map = convert2geojson.Init("map", {
     lat: 23.619, 
     lon: 120.795,
-    zoom: {
-      normal: 8,  
-      min: 1,
-      max: 17
-    }   
+    zoom: 7
   }); 
 ```
 * The first argument is `id` for map.
@@ -108,7 +100,7 @@ If your data is not at local, you need to set second argument to be `undefined`,
     convert2geojson.Reset(map, {
       lat: 23.619, 
       lon: 120.795,
-      zoom: 8
+      zoom: 7
     }); 
   });
 ```
