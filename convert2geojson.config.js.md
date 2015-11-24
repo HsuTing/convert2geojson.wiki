@@ -7,7 +7,7 @@ module.exports = {
   input: [
     {'try': {
       url: './input/test.json',
-      symbol: {lon: 'Longitude', lat: 'Latitude', unit: { Village: "Village" }}
+      symbol: {lon: 'Longitude', lat: 'Latitude', unit: { }}
     }}  
   ],  
   output: {
@@ -27,7 +27,7 @@ module.exports = {
 ...
   {'try': {
     url: './input/test.json',
-    symbol: {path: 'pathname', unit: { Village: "Village" }}
+    symbol: {path: 'pathname', unit: { }}
   }} 
 ...
 ```
@@ -39,7 +39,7 @@ module.exports = {
 ...
   {'try': {
     url: './input/test.json',
-    symbol: {lon: 'Longitude', lat: 'Latitude', include: { Village: "vill" }, unit: { Village: "Village" }}
+    symbol: {lon: 'Longitude', lat: 'Latitude', include: { Village: "vill" }, unit: { }}
   }}
 ...
 ```
@@ -52,7 +52,7 @@ Write those fields which you want in `include`. In this example, Village is fiel
   {'try': {
     url: './input/test.json',
     handle: function(d) { d[0].data[0].name = "try_1"; return d; },
-    symbol: {lon: 'Longitude', lat: 'Latitude', include: { Village: "vill" }, unit: { Village: "Village" }}
+    symbol: {lon: 'Longitude', lat: 'Latitude', include: { Village: "vill" }, unit: { }}
   }}
 ...
 ```
