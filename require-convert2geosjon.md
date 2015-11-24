@@ -14,6 +14,7 @@ This is just for easy map. So, if you want to do some complex map, you can see [
 * [Use function Map](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/index2.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/example/index2.html)
 * [Get data from a link](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/use-url.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/example/use-url.html)
 * [Get data from a local file](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/use-local-file.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/example/use-local-file.html)
+* [Use src to load convert2geojson](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/use-src.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/example/use-src.html)
 
 ## Map
 
