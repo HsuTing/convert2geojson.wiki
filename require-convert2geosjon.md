@@ -12,8 +12,8 @@ This is just for easy map. So, if you want to do some complex map, you can see [
 
 * [Not use config.js](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/index1.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/example/index1.html)
 * [Use function Map](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/index2.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/example/index2.html)
-* [Get data from a link](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/index3.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/example/index3.html)
-* [Get data from a local file](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/index4.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/example/index4.html)
+* [Get data from a link](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/use-url.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/example/use-url.html)
+* [Get data from a local file](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/use-local-file.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/example/use-local-file.html)
 
 ## Map
 
