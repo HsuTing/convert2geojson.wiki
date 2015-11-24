@@ -1,8 +1,8 @@
-# What is unit
+# Defining a 'unit"
 
-`unit` is a difficult argument. As a result, I open a new page to Explain this. It is just for `json` file. you do not be worried about this if you use other type files.
+For `json` files, the `unit` is a difficult argument to explain. Do not worry about this if using other file types.
 
-For example, I have a input file like this.
+For example, with an input file that looks like this:
 ```
 [
   {
@@ -18,7 +18,7 @@ For example, I have a input file like this.
 ]
 ```
 
-If you need to set your `unit` like this.
+A `unit` is the following section:
 ```
 {
   "name": "title", 
@@ -29,33 +29,13 @@ If you need to set your `unit` like this.
 }
 ```
 
-If you need to set your `unit` like this.
-```
-{
-  "name": "title", 
-  "num": {
-    "no": "0",
-    "test": "1"
-  }
-}
-```
+The `unit` can be simply be set to `{name: ""}` or `{num: {}}`, and the program will find all data conforming to the unit form from top to bottom. All data in the same level will be included in the `unit`, and any additional data will be added to the end of each `unit`.  
 
-Then, you need to simplify this.
-```
-{
-  "num": {
-  }
-}
-```
+* A `unit` is only needed for complex data.
 
-Final, you can find you need to set `unit` as `{num: {}}`.
+## Setting a special unit
 
-* Program will find the form which is same as unit from top to bottom. and other data will be added to unit final. Other data in same level will be included in `unit`.
-* `unit` is for same complex data, so do not be worry about this. You just set one field `key` on the top level in `unit`.
-
-## When you need to set special unit
-
-If your input data like this
+With input data like the following:
 ```
 {
   "year": "2015",
@@ -74,7 +54,7 @@ If your input data like this
 }
 ```
 
-You just set `unit` to `{name: ""}`, and `year` will be added in all field in `data`. It is like this.
+Set `unit` to `{name: ""}`, and `year` will be added to each `unit` within `data`:
 ```
 "data": [
   {
@@ -92,7 +72,7 @@ You just set `unit` to `{name: ""}`, and `year` will be added in all field in `d
 ]
 ```
 
-Then, your output file will be like this.
+The output file will then be:
 ```
 {
   "type": "FeatureCollection",
