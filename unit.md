@@ -1,4 +1,4 @@
-# Defining a 'unit"
+# Defining a 'unit'
 
 For `json` files, the `unit` is a difficult argument to explain. Do not worry about this if using other file types.
 
