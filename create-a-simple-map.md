@@ -1,4 +1,4 @@
-# Open simple map
+# Create a simple map
 
 ## Basic
 ```
