@@ -1,5 +1,3 @@
-# Require convert2geosjon
-
 This is just for easy map. So, if you want to do some complex map, you can see [mapbox api](https://www.mapbox.com/mapbox-gl-js/examples/).
 
 * [Map](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#map) -> do all thing including `Init`, `Add`, `Set` and `Reset`
