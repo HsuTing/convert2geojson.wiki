@@ -1,5 +1,3 @@
-# Create a simple map
-
 ## Basic
 ```
 module.exports = {
