@@ -1,5 +1,3 @@
-# convert2geojson.config.js
-
 ## Basic
 
 ```
