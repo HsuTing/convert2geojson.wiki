@@ -81,7 +81,7 @@ If your data is not at local, you need to set second argument to be `undefined`,
 * You need to save data from `Init` to a variable, and give this variable to add in the first argument.
 * The second argument is the path of your file, and this form is `{your path}/[name].{your file extension}`. You do not change `[name]`. Because program will change `[name]` to `filename`.
 * The third is an array, and it is the same with `simple.include` in `convert2geojson.config.js`.
-* You can see [here](https://github.com/HsuTing/convert2geojson/wiki/create-a-simple-map#choose-output-fields) to know what you can add in the third argument.
+* You can see [here](https://github.com/HsuTing/convert2geojson/wiki/create-a-simple-map#custom-content) to know what you can add in the third argument.
 
 ## Set
 
