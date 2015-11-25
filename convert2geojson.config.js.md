@@ -18,7 +18,7 @@ module.exports = {
 ```
 1. In input, first key name is output filename. In this example, try is output filename. `url` can be **a path of file or a link**. If you use link, you need to add `!(File extension)`. For example, your url is like `http://example.com`. If you need to use `json`, you just need to add `!json` to url. That will be like `http://example.com!json`.
 2. `lon` is name of Longitude. `lat` is name of Latitude. For example, if your data is like `{Longitude: 120, Latitude: 24}`, you need to set `{lon: 'Longitude', lat: 'Latitude'}`.
-3. For `json` file, the most important thing is `unit`. You need to tell program your min unit. `unit` is min unit of every data, and other data will be added in min `unit`. Normal state, you just set every top field `key` in `unit`. Other setting can be seen at [unit](https://github.com/HsuTing/convert2geojson/wiki/Unit).
+3. For `json` file, the most important thing is `unit`. You need to tell program your min unit. `unit` is min unit of every data, and other data will be added in min `unit`. Normal state, you just set `unit` as `unit: { }`. Other setting can be seen at [unit](https://github.com/HsuTing/convert2geojson/wiki/Unit).
 4. `[name]` in filename is fixed. Do not modify it, but file extension can change to every type you want. `path` is output folder, every file will be created in here.
 
 ## Add LineString and Polygon in output field
