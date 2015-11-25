@@ -43,7 +43,7 @@ module.exports = {
 ```
 `simple.zoom` is default at **7**. 
 
-## Choose output fields
+## Custom content
 ```
 module.exports = {
   output: {...},
