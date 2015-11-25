@@ -1,6 +1,6 @@
-This is just for easy map. So, if you want to do some complex map, you can see [mapbox api](https://www.mapbox.com/mapbox-gl-js/examples/).
+This is just for creating a simple map. Therefore, if you want to create a complex map, you can see [mapbox api](https://www.mapbox.com/mapbox-gl-js/examples/).
 
-* [Map](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#map) -> do all thing including `Init`, `Add`, `Set` and `Reset`
+* [Map](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#map) -> doing all function: `Init`, `Add`, `Set` and `Reset`
 * [Init](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#init)
 * [Add](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#add)
 * [Set](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#set)
@@ -8,14 +8,14 @@ This is just for easy map. So, if you want to do some complex map, you can see [
 
 ## Example code
 
-* [Not use config.js](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/index1.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/example/index1.html)
-* [Use function Map](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/index2.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/example/index2.html)
-* [Get data from a link](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/use-url.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/example/use-url.html)
-* [Get data from a local file](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/use-local-file.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/example/use-local-file.html)
+* [Not using config.js](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/index1.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/example/index1.html)
+* [Using function Map](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/index2.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/example/index2.html)
+* [Getting data from a link](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/use-url.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/example/use-url.html)
+* [Getting data from a local file](https://github.com/HsuTing/convert2geojson/blob/gh-pages/example/src/use-local-file.jsx) -> [Demo](http://hsuting.github.io/convert2geojson/example/use-local-file.html)
 
 ## Map
 
-* You can require `convert2geojson.config.js` like this.
+* Require `convert2geojson.config.js`:
 ```
 var convert2geojson = require('convert2geojson');
 var config = require('./convert2geojson.config.js');
@@ -25,7 +25,7 @@ var config = require('./convert2geojson.config.js');
 })();
 ```
 
-* You also use an object.
+* Using an object:
 ```
 var convert2geojson = require('convert2geojson');
 
@@ -50,7 +50,7 @@ var convert2geojson = require('convert2geojson');
 })();
 ```
 
-* If you do not know how to set `convert2geojson.config.js`. You can see [open simple map](https://github.com/HsuTing/convert2geojson/wiki/open-a-simple-map).
+* If you do not know how to set `convert2geojson.config.js`, seeing [create a simple map](https://github.com/HsuTing/convert2geojson/wiki/create-a-simple-map).
 
 ## Init
 
@@ -81,7 +81,7 @@ If your data is not at local, you need to set second argument to be `undefined`,
 * You need to save data from `Init` to a variable, and give this variable to add in the first argument.
 * The second argument is the path of your file, and this form is `{your path}/[name].{your file extension}`. You do not change `[name]`. Because program will change `[name]` to `filename`.
 * The third is an array, and it is the same with `simple.include` in `convert2geojson.config.js`.
-* You can see [here](https://github.com/HsuTing/convert2geojson/wiki/open-simple-map#choose-output-fields) to know what you can add in the third argument.
+* You can see [here](https://github.com/HsuTing/convert2geojson/wiki/create-a-simple-map#choose-output-fields) to know what you can add in the third argument.
 
 ## Set
 
