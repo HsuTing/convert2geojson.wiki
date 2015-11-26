@@ -3,6 +3,7 @@ This is just for creating a simple map. Therefore, if you want to create a compl
 * [Map](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#map) -> doing all function: `Init`, `Add`, `Set` and `Reset`
 * [Init](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#init)
 * [Add](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#add)
+* [Input](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#input)
 * [Set](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#set)
 * [Reset](https://github.com/HsuTing/convert2geojson/wiki/require-convert2geosjon#reset)
 
