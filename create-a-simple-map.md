@@ -57,7 +57,7 @@ module.exports = {
 ```
 If you write `{'try': {}}`, all information will show on the simple map. `title` will be in popup content at starting. The format in `title` and `content` is same. If value is empty, that will show only value. For example, if your data is like `{"Country": "Taiwan"}`, you can set `{Country: ""}`, and will get `Taiwan` in output. On the other hand, you set `{Country: "Country"}`, and will get `Country: Taiwan`.
 
-![Choose output field](https://lh3.googleusercontent.com/GWAA4JvJjT6pO-TKCr-EYN8HTMeHdfIoVYok-RYSH54IGRaVDSeDK42SdNvZCIFKWIDhi9Eaf3m6I9MrQo3IfTcf2Aly-5T_xRUlSxSjNuptxZGyDh2P9vhDRmWZvT3ofc2a5xUnwboNFrb713W38J8DuVcJXBoFl09DUNHcc9BNAyP6HmKulaHuSXmunHyBrm1_Lkk2KSWJeW0G24LwzPq7AHvio2rc0AyHtgP5WpG7naKuqJ8hADVds8dfjVpi3hx36kuQgZdYuHEVaCB8-CsfU499H_lig6v7F1eWJkISXLXvd6zBDk12TT-X18cOAhAXXY_-EBbL7JoUj33ZuBwnmYwSBhDOs8eIGs55G5NWIknGxjwAvH0T7r99JIKUAXVt1z2s046KVelMFLSZDviL6_Tvb6UfqJPSv2wB4egKFc11ifXseJwQN5vh_CpNE_ctgRDNisgxkANBFXP29RRtz2TIWuIDTqabhawJ_5gMb24yLXEp2F5ieQkYACML2VfaO3N4JqbHf0NWd1XA5XeVbrBQoIoKzpqdXXaWlgk=w1472-h856-no)
+![Choose output field](https://lh3.googleusercontent.com/Xnkep5HyuJ-X85WUa6xowvS8X8yv9uP0pMwIKAd76tjpE9KJzrsDY5Qd1gVxDTJ7g5hVV3GBUPH_jvaRCLYrKaIQNxCDFiqqeWbgr0iT8BTH1UMmBQzctZa22itHN6YtWM3WOHKZWC-S7JPIei-Sb6FDxPFlkWyFsUX484JYIc_A6IFFGecaZ62dpQ64mu2Oa4aBukRBAVp-2OPvXr537fpKMA1BTdeuSHh4VlPzy4qWIc1X-SxjkXV2jDdWBj-FoIKh3VPUD35stT-Q1t5IvEBQdYvuONtGn7I8Z4cHlvvW6Hxwxd1-9Rvqq6HQ5OR5rHeRMcYLARmHCEQONVDJqKg0o1ViKXN9wtmo9t3Z5FshTDxURgWAja5uTpVpvN-Zv1JvrBk3wILBmzldk6SYiOt2reNU28xC1UBs08XNCwOrGaxt2238Fn_7iNSisCdUDejWgTf6_9jkRwXcg9j3XK2CI1mnTrJwpktK9m8YquVtysuylxTuJ1m6EgilWsdVKBmee2Ai9LlDRIkdpvGVl8rDMqK9GcNNW_oRc-Davrw=w2556-h1262-no)
 
 ## Custom layer
 
