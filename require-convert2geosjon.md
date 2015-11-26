@@ -66,6 +66,7 @@ var convert2geojson = require('convert2geojson');
 
 ## Add
 
+Using this function to add geojson on the map:
 ```
   convert2geojson.Add(map, "./example/data/[name].geojson", [
     {'data': {}}
@@ -82,6 +83,24 @@ If your data is not at local, you need to set second argument to be `undefined`,
 * The second argument is the path of your file, and this form is `{your path}/[name].{your file extension}`. You do not change `[name]`. Because program will change `[name]` to `filename`.
 * The third is an array, and it is the same with `simple.include` in `convert2geojson.config.js`.
 * You can see [here](https://github.com/HsuTing/convert2geojson/wiki/create-a-simple-map#custom-content) to know what you can add in the third argument.
+
+## Input
+
+Using this function to get goejson:
+```
+  var output = convert2geojson.Input(data, "temp." + type, symbol);
+```
+* The second argument is `filename`, and `type` is this file`s type. If you need to give many files, you need to change file name.
+* `symbol` is identical with `symbol` in [convert2geojson.config.js](https://github.com/HsuTing/convert2geojson/wiki/convert2geojson.config.js).
+
+Adding a function to modify the data before this program converts data to geojson:
+```
+function handleFunction(d) {
+  d[0].data[0].name = "try_1";
+  return d;
+};
+var output = convert2geojson.Input(data, "temp." + type, symbol, handleFunction);
+```
 
 ## Set
 
